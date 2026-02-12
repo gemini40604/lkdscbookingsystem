@@ -1,4 +1,5 @@
 {
   "name": "TWGHs Room Booking System",
-  "description": "A comprehensive room booking management system for the Lok Kwan District Support Centre featuring calendar views, timeline scheduling, and booking management."
+  "description": "A comprehensive room booking management system for TWGHs Lok Kwan District Support Centre, featuring dashboard, timeline, and mobile views.",
+  "requestFramePermissions": []
 }
